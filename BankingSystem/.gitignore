@@ -1,0 +1,9 @@
+# compiled classes and jGRASP files
+*.class
+*.proj
+*.jgr
+# local database files (created when the program runs)
+data/
+
+# Maven build output
+target/
